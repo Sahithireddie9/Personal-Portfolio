@@ -21,8 +21,9 @@ export const HeroSection = () => {
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-             I build robust and scalable applications with modern technologies. Specializing in full-stack Java development, I design resilient back-end services with Spring Boot and craft intuitive front-end interfaces with React, delivering solutions that are both powerful and user-friendly.
-          </p>
+          I’m a Full Stack Developer with 4+ years of experience building scalable, cloud-native applications using Java, Spring Boot, AWS, and React. I specialize in modernizing systems, optimizing performance, and delivering full-stack solutions that are robust, efficient, and user-friendly.
+        </p>
+
 
           <div className="pt-4 opacity-0 animate-fade-in-delay-4">
             <a href="#projects" className="cosmic-button">
